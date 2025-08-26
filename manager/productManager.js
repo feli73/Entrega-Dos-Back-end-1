@@ -48,6 +48,8 @@ async addProduct(productData) {
     thumbnails: productData.thumbnails ?? []
   };
 
+    console.log('Agregando producto:', newProduct); 
+
   products.push(newProduct);
 
   await fs.promises.writeFile(this.path, JSON.stringify(products, null, 2));
